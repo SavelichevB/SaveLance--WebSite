@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaveLance - Главная</title>
+    <link rel="icon" type="image/x-icon" href="img/savelance.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-brand">SaveLance</div>
+        <div class="nav-items">
+            <div class="nav-item active" data-modal="main">ГЛАВНАЯ</div>
+            <div class="nav-item" data-modal="about">О НАС</div>
+            <div class="nav-item" data-modal="contact">СВЯЗЬ</div>
+        </div>
+    </nav>
+
+    <main class="main">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">SaveLance</h1>
+                <p class="hero-subtitle">Свободный и безопасный сервис для фрилансеров</p>
+                <p class="hero-text">Без комиссий • Полная безопасность • Прямые сделки</p>
+                <a class="cta-button" href="https://web.telegram.org/k/#@savelance_bot" target="_blank">Начать сейчас</a>
+            </div>
+            <div class="hero-visual">
+                <img src="img/savelance-i1.png" alt="SaveLance" class="hero-image">
+                <div class="visual-glow"></div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">💎</div>
+                <h3>0% комиссия</h3>
+                <p>Все деньги остаются у вас</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>Безопасность</h3>
+                <p>Система рейтинга двух сторон сделки</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Свобода</h3>
+                <p>Прямой выход в личные сообщения</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-glass" id="aboutModal">
+            <button class="modal-close">&times;</button>
+            <h2>О НАС</h2>
+            <div class="modal-content">
+                <p>SaveLance - это платформа для фрилансеров и заказчиков, в виде Telegram бота - @savelance_bot</p>
+                <div class="modal-features">
+                    <div class="modal-feature">
+                        <span class="feature-bullet">✦</span>
+                        <span>Основано в 2025 году</span>
+                    </div>
+                    <div class="modal-feature">
+                        <span class="feature-bullet">✦</span>
+                        <span>4+ активных фрилансеров</span>
+                    </div>
+                </div>
+                <p>Наша миссия - создать пространство, где фриланс безопасен.</p>
+            </div>
+        </div>
+
+        <div class="modal-glass" id="contactModal">
+            <button class="modal-close">&times;</button>
+            <h2>СВЯЗЬ С НАМИ</h2>
+            <div class="modal-content">
+                <p>Мы всегда рады фидбекам и готовы ответить на ваши вопросы.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>support@sbaeco.ru</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💬</span>
+                        <span>Telegram канал: @savelance</span>
+                    </div>
+                </div>
+                <p>Ответим в течение 3х дней</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
